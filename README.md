@@ -38,17 +38,9 @@ Full Stack Software Engineer with **5+ years of experience** designing, moderniz
 ### Tech Stack
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,fastapi,django,flask,php,laravel,ts,js,react,nextjs&theme=dark&perline=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,fastapi,django,flask,php,laravel,ts,js,react,nextjs&theme=light&perline=10" />
-    <img alt="Core Languages and Frameworks" src="https://skillicons.dev/icons?i=py,fastapi,django,flask,php,laravel,ts,js,react,nextjs&theme=dark&perline=10" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=py,fastapi,django,flask,php,laravel,ts,js,react,nextjs&theme=dark&perline=10" alt="Core Languages and Frameworks" />
   <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue,tailwind,postgres,mysql,supabase,docker,cypress,playwright,git,linux&theme=dark&perline=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vue,tailwind,postgres,mysql,supabase,docker,cypress,playwright,git,linux&theme=light&perline=10" />
-    <img alt="Databases, DevOps and Testing" src="https://skillicons.dev/icons?i=vue,tailwind,postgres,mysql,supabase,docker,cypress,playwright,git,linux&theme=dark&perline=10" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=vue,tailwind,postgres,mysql,supabase,docker,cypress,git,linux,vercel&theme=dark&perline=10" alt="Databases, DevOps and Testing" />
 </div>
 
 <br/>
